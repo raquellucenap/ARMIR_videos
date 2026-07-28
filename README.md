@@ -64,4 +64,4 @@ This repository has been created exclusively to facilitate the review process by
 
 To preserve the anonymity of the submission, no source code, deployment information, or project identifiers are included.
 
-The final camera-ready version of the paper will include links to the public ARMIR web platform and the complete open-source implementation.
+The final camera-ready version of the paper will include a link to the public ARMIR web platform.

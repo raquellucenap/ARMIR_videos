@@ -1,25 +1,19 @@
 # ARMIR Demonstration Videos
 
-This repository contains demonstration videos illustrating the main functionalities of **ARMIR (Accessible Real-Time Music Interaction through Retrieval)**.
-
+This repository contains demonstration videos illustrating the main functionalities of **ARMIR**.
 The videos complement the accompanying paper by showing the complete workflow of the system, from music preparation to user interaction and performance analysis.
 
 ## Video 1 – User Management
 
-This video presents the therapist interface for creating and managing participants.
+This video presents the interface for creating and managing participants.
 
-It shows how therapists can:
-
-* Create new participant profiles
-* Manage previous sessions
-* Access stored interaction data
-* Prepare new intervention sessions
+It shows how users can  Create new participant profiles
 
 ---
 
 ## Video 2 – Music Upload and MIR Pre-processing
 
-This video demonstrates how a new song is uploaded to ARMIR and automatically processed by the Music Information Retrieval (MIR) pipeline. The system extracts:
+This video demonstrates how a new song is uploaded to ARMIR and automatically processed by the Music Information Retrieval (MIR) pipeline. It also show how is added a song image cover. The system extracts:
 
 * Chord progression
 * Beat and downbeat annotations
@@ -54,7 +48,6 @@ It demonstrates:
 * Real-time body tracking
 * Continuous control of musical parameters
 * Guided and exploratory exercises
-* Automatic recording of movement trajectories
 * Post-session visual analytics
 
 ---

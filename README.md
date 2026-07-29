@@ -7,7 +7,7 @@ The videos complement the accompanying paper by showing the complete workflow of
 
 This video presents the interface for creating and managing participants.
 
-It shows how users can  Create new participant profiles
+It shows how users can create new participant profiles
 
 ---
 

@@ -52,10 +52,8 @@ It demonstrates:
 
 ---
 
-## Anonymous Repository
+## Repository
 
 This repository has been created exclusively to facilitate the review process by providing demonstration videos of the proposed framework.
 
-To preserve the anonymity of the submission, no source code, deployment information, or project identifiers are included.
-
-The final camera-ready version of the paper will include a link to the public ARMIR web platform.
+The link to the public ARMIR web platform is https://dmi.appskynote.com/login.
